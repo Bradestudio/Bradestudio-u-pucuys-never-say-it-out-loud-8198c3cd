@@ -1,8 +1,8 @@
 # Never Say It Out Loud
 
 [![make.fun · u-pucuys-never-say-it-out-loud-8198c3cd](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
-[![rank](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/Bradestudio/u-pucuys-never-say-it-out-loud-8198c3cd/rank.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
-[![reward](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/Bradestudio/u-pucuys-never-say-it-out-loud-8198c3cd/reward.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
+[![rank](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/Bradestudio/Bradestudio-u-pucuys-never-say-it-out-loud-8198c3cd/rank.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
+[![reward](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/Bradestudio/Bradestudio-u-pucuys-never-say-it-out-loud-8198c3cd/reward.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
 
 A make.fun bounty entry for **"Never Say It Out Loud"** (sponsor u-pucuys).
 
